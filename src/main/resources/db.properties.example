@@ -1,0 +1,13 @@
+mysql.driver=com.mysql.cj.jdbc.Driver
+mysql.master.url=jdbc:mysql://127.0.0.1:3306/knowledge_qa?characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+mysql.master.username=knowledgeqa
+mysql.master.password=
+mysql.slave.url=jdbc:mysql://127.0.0.1:3306/knowledge_qa?characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+mysql.slave.username=knowledgeqa
+mysql.slave.password=
+mysql.maximumPoolSize=10
+mysql.minimumIdle=1
+mysql.connectionTimeout=30000
+mongo.host=127.0.0.1
+mongo.port=27017
+mongo.database=knowledge_qa

@@ -1,0 +1,9 @@
+/target/
+.idea/
+*.iml
+.vscode/
+.env
+.env.*
+/src/main/resources/db.properties
+/logs/
+*.log
